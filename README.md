@@ -1,3 +1,63 @@
-Source code for the [The Definitive Guide to Celery and Flask](https://testdriven.io/courses/flask-celery/) course by [Michael Yin](https://github.com/michael-yin/).
+# Flask Celery EKS Project
 
-For Mac Silicon users, if you get some weird errors, you might need to run `export DOCKER_DEFAULT_PLATFORM=linux/amd64` before running the Docker Compose commands. For more details, please check out this [Github issue](https://github.com/testdrivenio/fastapi-celery-project/issues/7#issuecomment-1416787688).
+A cloud-native asynchronous task processing system built with Flask and Celery, deployed on AWS EKS using Terraform.
+
+## Overview
+
+This project demonstrates how to handle background tasks efficiently using asynchronous processing. Instead of executing long-running operations inside the main application, tasks are delegated to Celery workers to improve performance and responsiveness.
+
+## Architecture
+
+- Flask: Web API
+- Celery: Background task processing
+- Redis / RabbitMQ: Message broker
+- Flower: Task monitoring
+- Docker: Containerization
+- Amazon ECR: Image registry
+- Kubernetes (EKS): Orchestration
+- Terraform: Infrastructure provisioning
+
+## Tech Stack
+
+- Python (Flask)
+- Celery
+- Redis / RabbitMQ
+- Docker
+- Kubernetes (EKS)
+- Terraform
+- AWS (ECR, VPC, IAM)
+
+## Infrastructure
+
+Provisioned with Terraform:
+- VPC (public and private subnets)
+- EKS cluster
+- Managed node group
+- IAM roles and policies
+
+## Deployment Flow
+
+1. Build Docker images
+2. Push images to Amazon ECR
+3. Provision infrastructure with Terraform
+4. Configure kubectl to connect to EKS
+5. Deploy using Kubernetes manifests
+
+## Project Structure
+
+
+.
+├── terraform/
+├── k8s/
+├── compose/
+├── app/
+└── requirements/
+
+
+## Key Learnings
+
+- Deploying applications on Kubernetes (EKS)
+- Infrastructure as Code with Terraform
+- Container-based architecture
+- Asynchronous processing with Celery
+- Cloud-native system design
