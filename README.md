@@ -2,22 +2,28 @@
 
 A cloud-native asynchronous task processing system based on a Flask and Celery application, deployed on AWS EKS using Terraform.
 
+---
+
 ## Overview
 
 This project demonstrates how to handle background tasks efficiently using asynchronous processing. Instead of executing long-running operations inside the main application, tasks are delegated to Celery workers to improve performance and responsiveness.
 
 This project focuses on containerizing and deploying an existing Flask + Celery application using Kubernetes and Infrastructure as Code principles.
 
+---
+
 ## Architecture
 
-- **Flask** - Web API
-- **Celery** - Background task processing
-- **Redis / RabbitMQ** - Message broker
-- **Flower** - Task monitoring
-- **Docker** - Containerization
-- **Amazon ECR** - Image registry
-- **Kubernetes (EKS)** - Orchestration
-- **Terraform** - Infrastructure provisioning
+- Flask - Web API  
+- Celery - Background task processing  
+- Redis / RabbitMQ - Message broker  
+- Flower - Task monitoring  
+- Docker - Containerization  
+- Amazon ECR - Image registry  
+- Kubernetes (EKS) - Orchestration  
+- Terraform - Infrastructure provisioning  
+
+---
 
 ## Tech Stack
 
@@ -32,6 +38,8 @@ This project focuses on containerizing and deploying an existing Flask + Celery 
 | Infrastructure | AWS (EKS, ECR, VPC, IAM)            |
 | IaC            | Terraform                           |
 
+---
+
 ## Features
 
 - Asynchronous task processing with Celery  
@@ -42,26 +50,30 @@ This project focuses on containerizing and deploying an existing Flask + Celery 
 - Kubernetes deployment manifests  
 - Health checks (readiness & liveness probes)  
 
+---
+
 ## Project Structure
 
-
+```
 .
-├── app.py # Flask entry point
-├── celery_app.py # Celery configuration
+├── app.py
+├── celery_app.py
 ├── requirements.txt
-├── project/ # Application modules
-│ ├── config.py
-│ ├── celery_utils.py
-│ ├── users/
-│ └── tdd/
-├── compose/ # Docker configurations
-│ ├── local/
-│ └── production/
+├── project/
+│   ├── config.py
+│   ├── celery_utils.py
+│   ├── users/
+│   └── tdd/
+├── compose/
+│   ├── local/
+│   └── production/
 ├── infra-k8s/
-│ ├── eks-terraform/ # Terraform config
-│ └── k8s/ # Kubernetes manifests
-└── migrations/ # Database migrations
+│   ├── eks-terraform/
+│   └── k8s/
+└── migrations/
+```
 
+---
 
 ## Quick Start
 
@@ -71,7 +83,11 @@ This project focuses on containerizing and deploying an existing Flask + Celery 
 pip install -r requirements.txt
 docker-compose up -d
 python app.py
-AWS EKS Deployment
+```
+
+### AWS EKS Deployment
+
+```bash
 # Build and push Docker image
 docker build -f compose/production/flask/Dockerfile -t flask-celery:latest .
 docker tag flask-celery:latest <ECR_URL>/flask-celery/flask-app:latest
@@ -86,25 +102,35 @@ aws eks update-kubeconfig --region <REGION> --name flask-celery-eks
 
 # Deploy
 kubectl apply -f ../k8s/
-Key Learnings
-Deploying applications on Kubernetes (EKS)
-Infrastructure as Code with Terraform
-Container-based architecture
-Asynchronous processing with Celery
-Cloud-native system design
-Common Commands
-# Check pods
-kubectl get pods -n flask-celery
+```
 
-# Describe pod (debugging)
+---
+
+## Key Learnings
+
+- Deploying applications on Kubernetes (EKS)
+- Infrastructure as Code with Terraform
+- Container-based architecture
+- Asynchronous processing with Celery
+- Cloud-native system design
+
+---
+
+## Common Commands
+
+```bash
+# Check pod status
+kubectl get pods -n flask-celery
 kubectl describe pod -n flask-celery <pod-name>
 
 # View logs
 kubectl logs -n flask-celery <pod-name>
 
-# Port forward
+# Port forward to access services
 kubectl port-forward -n flask-celery svc/flask-web 5000:5000
 kubectl port-forward -n flask-celery svc/flower 5555:5555
 
-# Monitor
+# Monitor resources
 kubectl top pods -n flask-celery
+```
+
