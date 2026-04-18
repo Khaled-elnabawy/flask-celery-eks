@@ -1,0 +1,92 @@
+##############################################
+# Flask Web App — Deployment + Service + HPA
+# NOTE: Replace <ECR_REPO_URL> with your actual ECR URL
+#   from terraform output: ecr_repository_url
+##############################################
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: flask-web
+  namespace: flask-celery
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: flask-web
+  template:
+    metadata:
+      labels:
+        app: flask-web
+    spec:
+      containers:
+        - name: flask-web
+          image: 442956084249.dkr.ecr.us-east-1.amazonaws.com/flask-celery/flask-app:latest
+          command: ["/start"]
+          ports:
+            - containerPort: 5000
+          envFrom:
+            - configMapRef:
+                name: flask-celery-config
+            - secretRef:
+                name: flask-celery-secrets
+          # Auto-healing: restart pod if app is unresponsive
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 5000
+            initialDelaySeconds: 30
+            periodSeconds: 15
+            timeoutSeconds: 5
+            failureThreshold: 3
+          # Traffic only sent when app is ready
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 5000
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            timeoutSeconds: 3
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "200m"
+            limits:
+              memory: "256Mi"
+              cpu: "400m"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: flask-web
+  namespace: flask-celery
+spec:
+  type: ClusterIP
+  selector:
+    app: flask-web
+  ports:
+    - port: 5000
+      targetPort: 5000
+---
+##############################################
+# HPA — Auto-scale Flask pods based on CPU
+##############################################
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: flask-web-hpa
+  namespace: flask-celery
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: flask-web
+  minReplicas: 2
+  maxReplicas: 6
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+

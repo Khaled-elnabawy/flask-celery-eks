@@ -1,0 +1,154 @@
+[2026-04-16 19:13:29,456: INFO/MainProcess] beat: Starting...
+[2026-04-16 19:13:29,758: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/app/utils.py:203: CDeprecationWarning: 
+    The 'CELERY_RESULT_BACKEND' setting is deprecated and scheduled for removal in
+    version 6.0.0. Use the result_backend instead
+
+  deprecated.warn(description=f'The {setting!r} setting',
+
+[2026-04-16 19:13:29,760: WARNING/MainProcess] Please run `celery upgrade settings path/to/settings.py` to avoid these warnings and to allow a smoother upgrade to Celery 6.0.
+[2026-04-16 19:13:30,647: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-04-16 19:13:30,657: INFO/MainProcess] Connected to redis://redis:6379/0
+[2026-04-16 19:13:30,657: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-04-16 19:13:30,662: INFO/MainProcess] mingle: searching for neighbors
+[2026-04-16 19:13:31,675: INFO/MainProcess] mingle: all alone
+[2026-04-16 19:13:31,690: INFO/MainProcess] celery@c94633a64cc6 ready.
+[2026-04-16 19:13:41,197: INFO/MainProcess] Events of group {task} enabled by remote.
+[2026-04-16 19:17:26,940: INFO/MainProcess] beat: Starting...
+[2026-04-16 19:17:27,333: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/app/utils.py:203: CDeprecationWarning: 
+    The 'CELERY_RESULT_BACKEND' setting is deprecated and scheduled for removal in
+    version 6.0.0. Use the result_backend instead
+
+  deprecated.warn(description=f'The {setting!r} setting',
+
+[2026-04-16 19:17:27,334: WARNING/MainProcess] Please run `celery upgrade settings path/to/settings.py` to avoid these warnings and to allow a smoother upgrade to Celery 6.0.
+[2026-04-16 19:17:28,411: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-04-16 19:17:28,421: INFO/MainProcess] Connected to redis://redis:6379/0
+[2026-04-16 19:17:28,423: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-04-16 19:17:28,429: INFO/MainProcess] mingle: searching for neighbors
+[2026-04-16 19:17:29,441: INFO/MainProcess] mingle: all alone
+[2026-04-16 19:17:29,452: INFO/MainProcess] celery@c94633a64cc6 ready.
+[2026-04-16 19:17:38,279: INFO/MainProcess] Events of group {task} enabled by remote.
+[2026-04-16 19:32:11,961: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/app/utils.py:203: CDeprecationWarning: 
+    The 'CELERY_RESULT_BACKEND' setting is deprecated and scheduled for removal in
+    version 6.0.0. Use the result_backend instead
+
+  deprecated.warn(description=f'The {setting!r} setting',
+
+[2026-04-16 19:32:11,961: WARNING/MainProcess] Please run `celery upgrade settings path/to/settings.py` to avoid these warnings and to allow a smoother upgrade to Celery 6.0.
+[2026-04-16 19:32:13,048: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-04-16 19:32:13,059: INFO/MainProcess] Connected to redis://redis:6379/0
+[2026-04-16 19:32:13,060: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-04-16 19:32:13,064: INFO/MainProcess] mingle: searching for neighbors
+[2026-04-16 19:32:14,076: INFO/MainProcess] mingle: all alone
+[2026-04-16 19:32:14,101: INFO/MainProcess] celery@c94633a64cc6 ready.
+[2026-04-16 19:32:18,278: INFO/MainProcess] Events of group {task} enabled by remote.
+[2026-04-16 19:33:27,666: INFO/MainProcess] beat: Starting...
+[2026-04-16 19:33:28,234: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/app/utils.py:203: CDeprecationWarning: 
+    The 'CELERY_RESULT_BACKEND' setting is deprecated and scheduled for removal in
+    version 6.0.0. Use the result_backend instead
+
+  deprecated.warn(description=f'The {setting!r} setting',
+
+[2026-04-16 19:33:28,236: WARNING/MainProcess] Please run `celery upgrade settings path/to/settings.py` to avoid these warnings and to allow a smoother upgrade to Celery 6.0.
+[2026-04-16 19:33:29,214: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-04-16 19:33:29,222: INFO/MainProcess] Connected to redis://redis:6379/0
+[2026-04-16 19:33:29,223: WARNING/MainProcess] /usr/local/lib/python3.11/site-packages/celery/worker/consumer/consumer.py:508: CPendingDeprecationWarning: The broker_connection_retry configuration setting will no longer determine
+whether broker connection retries are made during startup in Celery 6.0 and above.
+If you wish to retain the existing behavior for retrying connections on startup,
+you should set broker_connection_retry_on_startup to True.
+  warnings.warn(
+
+[2026-04-16 19:33:29,228: INFO/MainProcess] mingle: searching for neighbors
+[2026-04-16 19:33:30,238: INFO/MainProcess] mingle: all alone
+[2026-04-16 19:33:30,248: INFO/MainProcess] celery@0660bf60d84a ready.
+[2026-04-16 19:33:39,284: INFO/MainProcess] Events of group {task} enabled by remote.
+[2026-04-16 19:34:10,653: INFO/MainProcess] Task project.users.tasks.sample_task[81c2137b-2459-4e7e-8fb7-8b55d9d7fb77] received
+[2026-04-16 19:34:11,893: INFO/MainProcess] Task project.users.tasks.sample_task[e28a6bb1-adf9-4aa3-a3db-ada47f7eab4f] received
+[2026-04-16 19:34:11,992: ERROR/ForkPoolWorker-8] Task project.users.tasks.sample_task[e28a6bb1-adf9-4aa3-a3db-ada47f7eab4f] raised unexpected: Exception('random processing error')
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/celery/app/trace.py", line 453, in trace_task
+    R = retval = fun(*args, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/app/project/celery_utils.py", line 32, in __call__
+    return Task.__call__(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/celery/app/trace.py", line 736, in __protected_call__
+    return self.run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/project/users/tasks.py", line 28, in sample_task
+    api_call(email)
+  File "/app/project/users/views.py", line 29, in api_call
+    raise Exception('random processing error')
+Exception: random processing error
+[2026-04-16 19:34:16,778: INFO/ForkPoolWorker-7] Task project.users.tasks.sample_task[81c2137b-2459-4e7e-8fb7-8b55d9d7fb77] succeeded in 6.121218662000047s: None
+[2026-04-16 19:35:33,390: INFO/MainProcess] Task project.users.tasks.sample_task[50fe54b1-9f41-4de6-8a42-e72464395ca0] received
+[2026-04-16 19:35:33,445: ERROR/ForkPoolWorker-7] Task project.users.tasks.sample_task[50fe54b1-9f41-4de6-8a42-e72464395ca0] raised unexpected: Exception('random processing error')
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/celery/app/trace.py", line 453, in trace_task
+    R = retval = fun(*args, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/app/project/celery_utils.py", line 32, in __call__
+    return Task.__call__(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/celery/app/trace.py", line 736, in __protected_call__
+    return self.run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/project/users/tasks.py", line 28, in sample_task
+    api_call(email)
+  File "/app/project/users/views.py", line 29, in api_call
+    raise Exception('random processing error')
+Exception: random processing error
+[2026-04-16 19:38:37,539: INFO/MainProcess] Task project.users.tasks.sample_task[88f2f290-6af3-4960-98a6-3dc97479b40e] received
+[2026-04-16 19:38:37,555: ERROR/ForkPoolWorker-7] Task project.users.tasks.sample_task[88f2f290-6af3-4960-98a6-3dc97479b40e] raised unexpected: Exception('random processing error')
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/celery/app/trace.py", line 453, in trace_task
+    R = retval = fun(*args, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/app/project/celery_utils.py", line 32, in __call__
+    return Task.__call__(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/celery/app/trace.py", line 736, in __protected_call__
+    return self.run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/project/users/tasks.py", line 28, in sample_task
+    api_call(email)
+  File "/app/project/users/views.py", line 29, in api_call
+    raise Exception('random processing error')
+Exception: random processing error
+[2026-04-16 19:41:40,079: INFO/MainProcess] Task project.users.tasks.sample_task[61a262ef-291f-4987-8025-07b4c615407d] received
+[2026-04-16 19:41:47,027: INFO/ForkPoolWorker-7] Task project.users.tasks.sample_task[61a262ef-291f-4987-8025-07b4c615407d] succeeded in 6.9459119420002935s: None

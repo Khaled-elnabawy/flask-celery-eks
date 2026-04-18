@@ -1,0 +1,8 @@
+.terraform/
+infra-k8s/eks-terraform/.terraform/
+*.tfstate
+*.tfstate.backup
+**pycache**/
+*.pyc
+.env
+venv/

@@ -1,0 +1,10 @@
+##############################################
+# Namespace for all Flask-Celery resources
+##############################################
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: flask-celery
+  labels:
+    app: flask-celery
+
